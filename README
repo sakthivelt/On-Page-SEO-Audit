@@ -1,0 +1,257 @@
+# SEO Auditor - AI-Powered Website Analysis Tool
+
+An intelligent SEO auditing application that combines automated technical analysis with AI-powered content enhancement suggestions. Built with Node.js, PostgreSQL, Prisma, Playwright/Crawlee, and DeepSeek API.
+
+## 🚀 Features
+
+### Stage 1: Logic-Based Audit (Static Checks)
+- **Technical Analysis**: Missing `<title>`, `<meta description>`, heading tags
+- **Content Structure**: Multiple H1 tags, heading hierarchy issues
+- **Image Optimization**: Missing alt text detection
+- **Performance**: Large HTML size, low text-to-HTML ratio analysis
+- **Link Analysis**: Broken links, non-descriptive anchor text, HTTP links
+
+### Stage 2: LLM-Based Content Enhancements (DeepSeek AI)
+- **Content Quality**: Thin content detection and expansion suggestions
+- **SEO Optimization**: AI-generated meta descriptions and titles
+- **Readability**: Content simplification and improvement suggestions
+- **Keyword Integration**: Semantic topic coverage recommendations
+- **User Intent**: Content alignment with search intent
+
+### Stage 3: Hybrid Fixes
+- **Smart Suggestions**: Combines technical detection with AI-powered solutions
+- **Actionable Recommendations**: Specific fixes for detected issues
+- **Prioritized Results**: Issues ranked by SEO impact and difficulty
+
+### Stage 4: Comprehensive Reporting
+- **Multiple Formats**: JSON, Markdown, HTML reports
+- **Detailed Analysis**: Page-by-page breakdown with metrics
+- **Executive Summary**: High-level insights and recommendations
+- **Progress Tracking**: Real-time audit status and progress
+
+## 🛠 Technology Stack
+
+- **Backend**: Node.js with TypeScript
+- **Database**: PostgreSQL with Prisma ORM
+- **Web Crawling**: Playwright with Crawlee framework
+- **AI Integration**: DeepSeek API for content enhancement
+- **API Framework**: Express.js with comprehensive middleware
+- **Containerization**: Docker and Docker Compose
+- **Testing**: Jest with TypeScript support
+
+## 📋 Prerequisites
+
+- Node.js 18+
+- Docker and Docker Compose
+- DeepSeek API key
+
+## 🚀 Quick Start
+
+### 1. Clone and Setup
+```bash
+git clone <repository-url>
+cd seo-auditor
+cp .env.example .env
+```
+
+### 2. Configure Environment
+Edit `.env` file with your settings:
+```env
+DATABASE_URL="postgresql://seo_user:seo_password@localhost:5432/seo_auditor"
+PORT=3000
+NODE_ENV=development
+DEEPSEEK_API_KEY=your_deepseek_api_key_here
+DEEPSEEK_BASE_URL=https://api.deepseek.com
+```
+
+### 3. Start with Docker
+```bash
+# Start PostgreSQL database
+docker-compose up postgres -d
+
+# Install dependencies and run migrations
+npm install
+npm run db:push
+
+# Start development server
+npm run dev
+```
+
+Or run everything with Docker:
+```bash
+# Development mode
+docker-compose up app-dev
+
+# Production mode
+docker-compose up app
+```
+
+### 4. Verify Installation
+```bash
+curl http://localhost:3000/api/health
+```
+
+## 📖 API Usage
+
+### Create SEO Audit
+```bash
+curl -X POST http://localhost:3000/api/audits \
+  -H "Content-Type: application/json" \
+  -d '{
+    "websiteUrl": "https://example.com",
+    "targetKeywords": ["seo", "optimization", "website"],
+    "businessDescription": "Digital marketing agency specializing in SEO"
+  }'
+```
+
+### Check Audit Status
+```bash
+curl http://localhost:3000/api/audits/{auditId}/status
+```
+
+### Get Report
+```bash
+# JSON format
+curl http://localhost:3000/api/audits/{auditId}/report
+
+# HTML format
+curl "http://localhost:3000/api/audits/{auditId}/report?format=html"
+
+# Markdown format
+curl "http://localhost:3000/api/audits/{auditId}/report?format=markdown"
+```
+
+## 🔧 Development
+
+### Available Scripts
+```bash
+npm run dev          # Start development server with hot reload
+npm run build        # Build for production
+npm run start        # Start production server
+npm run test         # Run tests
+npm run lint         # Run ESLint
+npm run db:generate  # Generate Prisma client
+npm run db:push      # Push schema changes to database
+npm run db:migrate   # Run database migrations
+npm run db:studio    # Open Prisma Studio
+```
+
+### Project Structure
+```
+src/
+├── config/          # Configuration and database setup
+├── controllers/     # API route handlers
+├── middleware/      # Express middleware
+├── routes/          # API route definitions
+├── services/        # Business logic services
+├── types/           # TypeScript type definitions
+└── utils/           # Utility functions
+
+tests/
+├── services/        # Service unit tests
+└── setup.ts         # Test configuration
+```
+
+## 📊 Database Schema
+
+The application uses Prisma with PostgreSQL and includes these main entities:
+
+- **Website**: Domain and basic info
+- **Page**: Individual page analysis results
+- **Audit**: Audit sessions with configuration
+- **Issue**: Detected SEO issues with AI suggestions
+- **Image/Link**: Page assets analysis
+- **CrawlSession**: Crawling progress tracking
+
+## 🔍 SEO Analysis Features
+
+### Structural Issues Detection
+- Missing or poorly optimized title tags
+- Meta description issues
+- Heading tag problems (H1, H2 structure)
+- Image alt text analysis
+- HTML size and text ratio
+- Link quality assessment
+
+### AI-Powered Enhancements
+- **Smart Content Suggestions**: DeepSeek AI analyzes content and provides specific improvement recommendations
+- **SEO Copy Generation**: Auto-generated meta descriptions and titles optimized for target keywords
+- **Readability Improvements**: Content simplification suggestions
+- **Keyword Integration**: Natural keyword placement recommendations
+- **Topic Expansion**: Semantic topic suggestions for comprehensive coverage
+
+### Report Formats
+
+1. **JSON**: Programmatic access with complete data
+2. **HTML**: Interactive web report with charts and navigation
+3. **Markdown**: Documentation-friendly format for technical teams
+
+## 🚦 Rate Limiting
+
+- **General API**: 60 requests per minute per IP
+- **Audit Creation**: 5 audits per 15 minutes per IP
+- **Crawling**: Respects robots.txt and implements delays
+
+## 🔒 Security Features
+
+- Helmet.js security headers
+- CORS configuration
+- Input validation with Joi
+- SQL injection prevention with Prisma
+- Rate limiting protection
+
+## 📈 Performance
+
+- **Concurrent Crawling**: Configurable concurrent request limits
+- **Database Optimization**: Indexed queries and efficient relations
+- **Caching**: Built-in request caching for improved performance
+- **Memory Management**: Optimized for large website analysis
+
+## 🧪 Testing
+
+```bash
+# Run all tests
+npm test
+
+# Run tests with coverage
+npm run test -- --coverage
+
+# Run specific test file
+npm test -- services/seoAnalyzer.test.ts
+```
+
+## 📚 Documentation
+
+- [API Documentation](./API_DOCUMENTATION.md) - Complete API reference
+- [Database Schema](./prisma/schema.prisma) - Prisma schema definitions
+- [Environment Variables](./.env.example) - Configuration options
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Add tests for new functionality
+5. Ensure all tests pass
+6. Submit a pull request
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+## 🆘 Support
+
+For issues, feature requests, or questions:
+1. Check the [API Documentation](./API_DOCUMENTATION.md)
+2. Review existing issues in the repository
+3. Create a new issue with detailed information
+
+## 🔮 Roadmap
+
+- [ ] Advanced keyword research integration
+- [ ] Competitor analysis features
+- [ ] Performance monitoring integration
+- [ ] Custom rule configuration
+- [ ] Webhook notifications for audit completion
+- [ ] Multi-language content analysis
+- [ ] Advanced reporting with charts and graphs

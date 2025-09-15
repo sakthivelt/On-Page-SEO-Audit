@@ -1,0 +1,156 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Website {
+  id          String    @id @default(cuid())
+  url         String    @unique
+  domain      String
+  title       String?
+  description String?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  // Relations
+  audits      Audit[]
+  pages       Page[]
+
+  @@map("websites")
+}
+
+model Page {
+  id                String    @id @default(cuid())
+  url               String    @unique
+  title             String?
+  metaDescription   String?
+  h1Tags            String[]
+  h2Tags            String[]
+  content           String?
+  rawHtmlContent    String?   // Store raw HTML content with tags
+  h1TagsHtml        String[]  // Store H1 tags with HTML
+  h2TagsHtml        String[]  // Store H2 tags with HTML  
+  h3TagsHtml        String[]  // Store H3 tags with HTML
+  h3Tags            String[]  // Store H3 text content
+  htmlSize          Int?
+  textToHtmlRatio   Float?
+  wordCount         Int?
+  readabilityScore  Float?
+  statusCode        Int?
+  lastCrawled       DateTime?
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+
+  // Foreign Keys
+  websiteId         String
+  website           Website   @relation(fields: [websiteId], references: [id], onDelete: Cascade)
+
+  // Relations
+  issues            Issue[]
+  images            Image[]
+  links             Link[]
+
+  @@map("pages")
+}
+
+model Audit {
+  id                    String    @id @default(cuid())
+  status                String    @default("pending") // pending, running, completed, failed
+  targetKeywords        String[]
+  businessDescription   String?
+  targetLocation        String?
+  totalPages            Int       @default(0)
+  totalIssues           Int       @default(0)
+  highSeverityIssues    Int       @default(0)
+  mediumSeverityIssues  Int       @default(0)
+  lowSeverityIssues     Int       @default(0)
+  structuralIssuesPercentage Float @default(0)
+  contentIssuesPercentage    Float @default(0)
+  recommendations       String[]
+  startedAt             DateTime?
+  completedAt           DateTime?
+  createdAt             DateTime  @default(now())
+  updatedAt             DateTime  @updatedAt
+
+  // Foreign Keys
+  websiteId             String
+  website               Website   @relation(fields: [websiteId], references: [id], onDelete: Cascade)
+
+  // Relations
+  issues                Issue[]
+
+  @@map("audits")
+}
+
+model Issue {
+  id                String    @id @default(cuid())
+  issueType         String    // structural, content, hybrid
+  description       String
+  severity          String    // High, Medium, Low
+  suggestion        String?
+  aiSuggestion      String?
+  problemContent    String?   // Store the actual HTML content that caused the issue
+  fixed             Boolean   @default(false)
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+
+  // Foreign Keys
+  pageId            String
+  page              Page      @relation(fields: [pageId], references: [id], onDelete: Cascade)
+  auditId           String
+  audit             Audit     @relation(fields: [auditId], references: [id], onDelete: Cascade)
+
+  @@map("issues")
+}
+
+model Image {
+  id            String    @id @default(cuid())
+  src           String
+  alt           String?
+  hasAltText    Boolean   @default(false)
+  createdAt     DateTime  @default(now())
+
+  // Foreign Keys
+  pageId        String
+  page          Page      @relation(fields: [pageId], references: [id], onDelete: Cascade)
+
+  @@map("images")
+}
+
+model Link {
+  id            String    @id @default(cuid())
+  href          String
+  text          String
+  isInternal    Boolean   @default(false)
+  isWorking     Boolean?
+  statusCode    Int?
+  createdAt     DateTime  @default(now())
+
+  // Foreign Keys
+  pageId        String
+  page          Page      @relation(fields: [pageId], references: [id], onDelete: Cascade)
+
+  @@map("links")
+}
+
+model CrawlSession {
+  id              String    @id @default(cuid())
+  websiteUrl      String
+  status          String    @default("pending") // pending, running, completed, failed
+  pagesDiscovered Int       @default(0)
+  pagesCrawled    Int       @default(0)
+  errors          String[]
+  startedAt       DateTime?
+  completedAt     DateTime?
+  createdAt       DateTime  @default(now())
+  updatedAt       DateTime  @updatedAt
+
+  @@map("crawl_sessions")
+}

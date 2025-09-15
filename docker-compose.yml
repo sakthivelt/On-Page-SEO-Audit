@@ -1,0 +1,70 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: seo_auditor_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: seo_auditor
+      POSTGRES_USER: seo_user
+      POSTGRES_PASSWORD: seo_password
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U seo_user -d seo_auditor"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  app:
+    build: .
+    container_name: seo_auditor_app
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      - NODE_ENV=production
+      - DATABASE_URL=postgresql://seo_user:seo_password@postgres:5432/seo_auditor
+      - DEEPSEEK_API_KEY=sk-208b2bb4191144b38c94dbfc732f0ea7
+      - DEEPSEEK_BASE_URL=https://api.deepseek.com
+      - MAX_CONCURRENT_REQUESTS=5
+      - REQUEST_DELAY_MS=1000
+      - CRAWL_TIMEOUT_MS=30000
+    volumes:
+      - ./storage:/app/storage
+    command: npm start
+
+  app-dev:
+    build:
+      context: .
+      target: development
+    container_name: seo_auditor_app_dev
+    restart: unless-stopped
+    ports:
+      - "3001:3000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      - NODE_ENV=development
+      - DATABASE_URL=postgresql://seo_user:seo_password@postgres:5432/seo_auditor
+      - DEEPSEEK_API_KEY=sk-208b2bb4191144b38c94dbfc732f0ea7
+      - DEEPSEEK_BASE_URL=https://api.deepseek.com
+      - MAX_CONCURRENT_REQUESTS=5
+      - REQUEST_DELAY_MS=1000
+      - CRAWL_TIMEOUT_MS=30000
+    volumes:
+      - .:/app
+      - /app/node_modules
+      - ./storage:/app/storage
+    command: npm run dev
+
+volumes:
+  postgres_data:

@@ -1,0 +1,1160 @@
+{
+  "success": true,
+  "data": {
+    "websiteUrl": "https://portfolio-sakthivelt.web.app",
+    "analyzedPages": [
+      {
+        "url": "https://portfolio-sakthivelt.web.app/projectrequest",
+        "title": "Portfolio | sakthivelt",
+        "h1Tags": [
+          "SAKTHIVELsaktiveltofficial@gmail.com",
+          "Let's Work together"
+        ],
+        "h2Tags": [],
+        "content": "SAKTHIVELSAKTHIVELsaktiveltofficial@gmail.comHomeProjectsAboutProject RequestContactLet's Work togetherNameYour EmailMobile NumberAddressService requestDesign & DevelopDevelop OnlySEO , Design & Develop LinkedInInstagramGmailGitHub",
+        "htmlSize": 46219,
+        "textToHtmlRatio": 0.00499794456825115,
+        "wordCount": 15,
+        "readabilityScore": 2,
+        "images": [
+          {
+            "src": "/assets/sakthivel3-f8b88fcd.jpg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/system-regular-41-home(svg)-641d4a99.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/category(svg)-0d74488e.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/avatar2(svg)-dcbdc9de.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/call-phone(svg)-acd7ae07.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/user-3cb77f74.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/phone-e5f883e6.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/rupes-60cb8b0e.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/linkedIn-13b642e1.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/instagram-8ea26cbc.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/mail-9b539c99.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/github-0fe806c2.svg",
+            "hasAltText": false
+          }
+        ],
+        "links": [
+          {
+            "href": "mailto:sakthiveltofficial@gmail.com",
+            "text": "saktiveltofficial@gmail.com",
+            "isInternal": false
+          },
+          {
+            "href": "https://portfolio-sakthivelt.web.app/",
+            "text": "Home",
+            "isInternal": true
+          },
+          {
+            "href": "https://portfolio-sakthivelt.web.app/projects",
+            "text": "Projects",
+            "isInternal": true
+          },
+          {
+            "href": "https://portfolio-sakthivelt.web.app/about",
+            "text": "About",
+            "isInternal": true
+          },
+          {
+            "href": "https://portfolio-sakthivelt.web.app/projectrequest",
+            "text": "Project Request",
+            "isInternal": true
+          },
+          {
+            "href": "https://portfolio-sakthivelt.web.app/contact",
+            "text": "Contact",
+            "isInternal": true
+          },
+          {
+            "href": "https://www.linkedin.com/in/sakthivel-thangaraj",
+            "text": "LinkedIn",
+            "isInternal": false
+          },
+          {
+            "href": "https://www.instagram.com/_itz_s_a_k_t_h_i_/",
+            "text": "Instagram",
+            "isInternal": false
+          },
+          {
+            "href": "mailto:sakthiveltofficial@gmail.com",
+            "text": "Gmail",
+            "isInternal": false
+          },
+          {
+            "href": "https://github.com/sakthivelt",
+            "text": "GitHub",
+            "isInternal": false
+          }
+        ]
+      },
+      {
+        "url": "https://portfolio-sakthivelt.web.app/contact",
+        "title": "Portfolio | sakthivelt",
+        "h1Tags": [
+          "SAKTHIVELsaktiveltofficial@gmail.com",
+          "Find me on social"
+        ],
+        "h2Tags": [
+          "linkedIn",
+          "Instagram",
+          "GitHub",
+          "gmail"
+        ],
+        "content": "SAKTHIVELSAKTHIVELsaktiveltofficial@gmail.comHomeProjectsAboutProject RequestContactFind me on sociallinkedInview profile→Instagramview profile→GitHubview profile→gmailview profile→ LinkedInInstagramGmailGitHub",
+        "htmlSize": 48788,
+        "textToHtmlRatio": 0.00430433713208166,
+        "wordCount": 10,
+        "readabilityScore": 2,
+        "images": [
+          {
+            "src": "/assets/sakthivel3-f8b88fcd.jpg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/system-regular-41-home(svg)-641d4a99.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/category(svg)-0d74488e.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/avatar2(svg)-dcbdc9de.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/chat(svg)-de383cbf.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/linkedin-fd3fff44.svg",
+            "alt": "linkedIn",
+            "hasAltText": true
+          },
+          {
+            "src": "/assets/instagram-47f79ebb.svg",
+            "alt": "Instagram",
+            "hasAltText": true
+          },
+          {
+            "src": "/assets/github-d2bf9e4a.svg",
+            "alt": "GitHub",
+            "hasAltText": true
+          },
+          {
+            "src": "/assets/gmail-17c10e0e.svg",
+            "alt": "gmail",
+            "hasAltText": true
+          },
+          {
+            "src": "/assets/linkedIn-13b642e1.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/instagram-8ea26cbc.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/mail-9b539c99.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/github-0fe806c2.svg",
+            "hasAltText": false
+          }
+        ],
+        "links": [
+          {
+            "href": "mailto:sakthiveltofficial@gmail.com",
+            "text": "saktiveltofficial@gmail.com",
+            "isInternal": false
+          },
+          {
+            "href": "https://portfolio-sakthivelt.web.app/",
+            "text": "Home",
+            "isInternal": true
+          },
+          {
+            "href": "https://portfolio-sakthivelt.web.app/projects",
+            "text": "Projects",
+            "isInternal": true
+          },
+          {
+            "href": "https://portfolio-sakthivelt.web.app/about",
+            "text": "About",
+            "isInternal": true
+          },
+          {
+            "href": "https://portfolio-sakthivelt.web.app/projectrequest",
+            "text": "Project Request",
+            "isInternal": true
+          },
+          {
+            "href": "https://portfolio-sakthivelt.web.app/contact",
+            "text": "Contact",
+            "isInternal": true
+          },
+          {
+            "href": "https://www.linkedin.com/in/sakthivel-thangaraj",
+            "text": "linkedInview profile→",
+            "isInternal": false
+          },
+          {
+            "href": "https://www.instagram.com/_itz_s_a_k_t_h_i_/",
+            "text": "Instagramview profile→",
+            "isInternal": false
+          },
+          {
+            "href": "https://github.com/sakthivelt",
+            "text": "GitHubview profile→",
+            "isInternal": false
+          },
+          {
+            "href": "mailto:sakthiveltofficial@gmail.com",
+            "text": "gmailview profile→",
+            "isInternal": false
+          },
+          {
+            "href": "https://www.linkedin.com/in/sakthivel-thangaraj",
+            "text": "LinkedIn",
+            "isInternal": false
+          },
+          {
+            "href": "https://www.instagram.com/_itz_s_a_k_t_h_i_/",
+            "text": "Instagram",
+            "isInternal": false
+          },
+          {
+            "href": "mailto:sakthiveltofficial@gmail.com",
+            "text": "Gmail",
+            "isInternal": false
+          },
+          {
+            "href": "https://github.com/sakthivelt",
+            "text": "GitHub",
+            "isInternal": false
+          }
+        ]
+      },
+      {
+        "url": "https://portfolio-sakthivelt.web.app",
+        "title": "Portfolio | sakthivelt",
+        "h1Tags": [
+          "SAKTHIVELsaktiveltofficial@gmail.com",
+          "Full Stack Web Developer (MERN Stack)",
+          "0+",
+          "UI & UX Developer",
+          "0+",
+          "0years",
+          "Developer partner",
+          "Featured Projects",
+          "TechStack"
+        ],
+        "h2Tags": [],
+        "content": "SAKTHIVELSAKTHIVELsaktiveltofficial@gmail.comHomeProjectsAboutProject RequestContactFull Stack Web Developer (MERN Stack) Let's Work Together0+Completed Projects UI & UX Developer 0+Satisfied Clients 0yearsDesign Experience Developer partner Driving Innovation and Excellence as a Versatile Full Stack Developer(MERN) lookout for an amazing opportunity. With expertise in both front-end and back-end development, I bring a holistic approach to creating exceptional web experiences. Let's connect and explore how we can make something great together!Get in touchFeatured Projects View allTechStack LinkedInInstagramGmailGitHub",
+        "htmlSize": 56994,
+        "textToHtmlRatio": 0.0109660666035021,
+        "wordCount": 71,
+        "readabilityScore": 4,
+        "images": [
+          {
+            "src": "/assets/sakthivel3-f8b88fcd.jpg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/category(svg)-0d74488e.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/avatar2(svg)-dcbdc9de.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/chat(svg)-de383cbf.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/call-phone(svg)-acd7ae07.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/rightArrow(svg)-55c8be12.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/rightArrow(svg)-55c8be12.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/rightArrow(svg)-55c8be12.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/swap2k23-8ff00378.png",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/shopx-9c0c437e.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/elibrary-5d6b6152.png",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/libraryManagementSystem1-c59888e9.jpg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/studentManagement-2689d93c.png",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/react-e4b29659.svg",
+            "alt": "react",
+            "hasAltText": true
+          },
+          {
+            "src": "/assets/tailwind-css-27d815eb.svg",
+            "alt": "Tailwind Css",
+            "hasAltText": true
+          },
+          {
+            "src": "/assets/node-js-e7d380e9.svg",
+            "alt": "Node Js",
+            "hasAltText": true
+          },
+          {
+            "src": "/assets/express-933431ad.svg",
+            "alt": "Express",
+            "hasAltText": true
+          },
+          {
+            "src": "/assets/mongoDB-f24e7985.svg",
+            "alt": "Mongo DB",
+            "hasAltText": true
+          },
+          {
+            "src": "/assets/nextjs-0bc28617.svg",
+            "alt": "Next js",
+            "hasAltText": true
+          },
+          {
+            "src": "/assets/linkedIn-13b642e1.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/instagram-8ea26cbc.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/mail-9b539c99.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/github-0fe806c2.svg",
+            "hasAltText": false
+          }
+        ],
+        "links": [
+          {
+            "href": "mailto:sakthiveltofficial@gmail.com",
+            "text": "saktiveltofficial@gmail.com",
+            "isInternal": false
+          },
+          {
+            "href": "https://portfolio-sakthivelt.web.app/",
+            "text": "Home",
+            "isInternal": true
+          },
+          {
+            "href": "https://portfolio-sakthivelt.web.app/projects",
+            "text": "Projects",
+            "isInternal": true
+          },
+          {
+            "href": "https://portfolio-sakthivelt.web.app/about",
+            "text": "About",
+            "isInternal": true
+          },
+          {
+            "href": "https://portfolio-sakthivelt.web.app/projectrequest",
+            "text": "Project Request",
+            "isInternal": true
+          },
+          {
+            "href": "https://portfolio-sakthivelt.web.app/contact",
+            "text": "Contact",
+            "isInternal": true
+          },
+          {
+            "href": "https://portfolio-sakthivelt.web.app/projectrequest",
+            "text": "Let's Work Together",
+            "isInternal": true
+          },
+          {
+            "href": "https://www.linkedin.com/in/sakthivel-thangaraj-1b8a821b0/",
+            "text": "Get in touch",
+            "isInternal": false
+          },
+          {
+            "href": "https://portfolio-sakthivelt.web.app/projects",
+            "text": "View all",
+            "isInternal": true
+          },
+          {
+            "href": "https://www.linkedin.com/in/sakthivel-thangaraj",
+            "text": "LinkedIn",
+            "isInternal": false
+          },
+          {
+            "href": "https://www.instagram.com/_itz_s_a_k_t_h_i_/",
+            "text": "Instagram",
+            "isInternal": false
+          },
+          {
+            "href": "mailto:sakthiveltofficial@gmail.com",
+            "text": "Gmail",
+            "isInternal": false
+          },
+          {
+            "href": "https://github.com/sakthivelt",
+            "text": "GitHub",
+            "isInternal": false
+          }
+        ]
+      },
+      {
+        "url": "https://portfolio-sakthivelt.web.app/projects",
+        "title": "Portfolio | sakthivelt",
+        "h1Tags": [
+          "SAKTHIVELsaktiveltofficial@gmail.com",
+          "All Projects",
+          "National Level Tech Symposium (Registration WebSite)",
+          "ShopX (Billing System)",
+          "E-Library",
+          "Library Management System",
+          "Student Management System"
+        ],
+        "h2Tags": [],
+        "content": "SAKTHIVELSAKTHIVELsaktiveltofficial@gmail.comHomeProjectsAboutProject RequestContactAll Projectsnext jsNode jsMongo DBTailwind CssExpress National Level Tech Symposium (Registration WebSite) react jsReduxTailwind CssShopX (Billing System)react jsNode jsTailwind CssExpressE-Libraryreact jsNode jsSQLExpressLibrary Management Systemreact jsNode jsMongo DBTailwind CssExpressStudent Management System LinkedInInstagramGmailGitHub",
+        "htmlSize": 78866,
+        "textToHtmlRatio": 0.00541424695052367,
+        "wordCount": 32,
+        "readabilityScore": 2,
+        "images": [
+          {
+            "src": "/assets/sakthivel3-f8b88fcd.jpg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/system-regular-41-home(svg)-641d4a99.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/avatar2(svg)-dcbdc9de.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/chat(svg)-de383cbf.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/call-phone(svg)-acd7ae07.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/swap2k23-8ff00378.png",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/shopx-9c0c437e.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/elibrary-5d6b6152.png",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/libraryManagementSystem1-c59888e9.jpg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/studentManagement-2689d93c.png",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/linkedIn-13b642e1.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/instagram-8ea26cbc.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/mail-9b539c99.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/github-0fe806c2.svg",
+            "hasAltText": false
+          }
+        ],
+        "links": [
+          {
+            "href": "mailto:sakthiveltofficial@gmail.com",
+            "text": "saktiveltofficial@gmail.com",
+            "isInternal": false
+          },
+          {
+            "href": "https://portfolio-sakthivelt.web.app/",
+            "text": "Home",
+            "isInternal": true
+          },
+          {
+            "href": "https://portfolio-sakthivelt.web.app/projects",
+            "text": "Projects",
+            "isInternal": true
+          },
+          {
+            "href": "https://portfolio-sakthivelt.web.app/about",
+            "text": "About",
+            "isInternal": true
+          },
+          {
+            "href": "https://portfolio-sakthivelt.web.app/projectrequest",
+            "text": "Project Request",
+            "isInternal": true
+          },
+          {
+            "href": "https://portfolio-sakthivelt.web.app/contact",
+            "text": "Contact",
+            "isInternal": true
+          },
+          {
+            "href": "https://github.com/sakthivelt/SWAP_2K23",
+            "text": "",
+            "isInternal": false
+          },
+          {
+            "href": "https://github.com/sakthivelt/shopx",
+            "text": "",
+            "isInternal": false
+          },
+          {
+            "href": "https://github.com/sakthivelt/E-Library",
+            "text": "",
+            "isInternal": false
+          },
+          {
+            "href": "https://github.com/sakthivelt/LibraryManagement-Clint/",
+            "text": "",
+            "isInternal": false
+          },
+          {
+            "href": "https://github.com/sakthivelt/Student-Management-System-Client/",
+            "text": "",
+            "isInternal": false
+          },
+          {
+            "href": "https://www.linkedin.com/in/sakthivel-thangaraj",
+            "text": "LinkedIn",
+            "isInternal": false
+          },
+          {
+            "href": "https://www.instagram.com/_itz_s_a_k_t_h_i_/",
+            "text": "Instagram",
+            "isInternal": false
+          },
+          {
+            "href": "mailto:sakthiveltofficial@gmail.com",
+            "text": "Gmail",
+            "isInternal": false
+          },
+          {
+            "href": "https://github.com/sakthivelt",
+            "text": "GitHub",
+            "isInternal": false
+          }
+        ]
+      },
+      {
+        "url": "https://portfolio-sakthivelt.web.app/about",
+        "title": "Portfolio | sakthivelt",
+        "h1Tags": [
+          "SAKTHIVELsaktiveltofficial@gmail.com",
+          "FullStack Web Developer & Designer"
+        ],
+        "h2Tags": [
+          "GitHub",
+          "Figma",
+          "Git",
+          "Notion"
+        ],
+        "content": "SAKTHIVELSAKTHIVELsaktiveltofficial@gmail.comHomeProjectsAboutProject RequestContactFullStack Web Developer & DesignerBased in India.In my journey of crafting diverse web projects for various clients, I have developed a diverse mindset and an understanding of the needs and expectations of different customers and how to communicate effectively with them.I have also developed the knowledge of web design and development over the years, starting as a hobby and turning professional. I now have delivered over 5+ professional websites to different clients. I am very serious with my work, and the value I add results from my dedication and commitment towards the work I do.I have proudly succeeded in achieving a bachelor's degree in Computer Science and a master's degree in Computer Application. however, my pursuit for knowledge is never-ending, and I am always curious to learn more and more about what interests me.Driving Innovation and Excellence as a Versatile Full Stack Developer(MERN) lookout for an amazing opportunity. With expertise in both front-end and back-end development, I bring a holistic approach to creating exceptional web experiences. Let's connect and explore how we can make something great together!Tools I frequently useGitHubGitHub is a web-based platform for hosting and managing code repositories, facilitating collaboration among developers using GiGo to ProfileFigmaFigma is a web-based interface design application to collaborate in managing design projects.GitGit is a distributed version control system essential for tracking changes in software development and enabling seamless collaboration among developers.NotionNotion centralizes project management and content creation. It streamlines tasks to enhance productivity and efficiency. LinkedInInstagramGmailGitHub",
+        "htmlSize": 42386,
+        "textToHtmlRatio": 0.0425140376539423,
+        "wordCount": 245,
+        "readabilityScore": 5,
+        "images": [
+          {
+            "src": "/assets/sakthivel3-f8b88fcd.jpg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/system-regular-41-home(svg)-641d4a99.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/category(svg)-0d74488e.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/chat(svg)-de383cbf.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/call-phone(svg)-acd7ae07.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/sakthivel3-f8b88fcd.jpg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/github-0fe806c2.svg",
+            "alt": "GitHub",
+            "hasAltText": true
+          },
+          {
+            "src": "/assets/rightArrow(svg)-55c8be12.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/figma-f8ee6b04.svg",
+            "alt": "Figma",
+            "hasAltText": true
+          },
+          {
+            "src": "/assets/git-5d49e711.svg",
+            "alt": "Git",
+            "hasAltText": true
+          },
+          {
+            "src": "/assets/notion-1bac3fe2.svg",
+            "alt": "Notion",
+            "hasAltText": true
+          },
+          {
+            "src": "/assets/linkedIn-13b642e1.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/instagram-8ea26cbc.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/mail-9b539c99.svg",
+            "hasAltText": false
+          },
+          {
+            "src": "/assets/github-0fe806c2.svg",
+            "hasAltText": false
+          }
+        ],
+        "links": [
+          {
+            "href": "mailto:sakthiveltofficial@gmail.com",
+            "text": "saktiveltofficial@gmail.com",
+            "isInternal": false
+          },
+          {
+            "href": "https://portfolio-sakthivelt.web.app/",
+            "text": "Home",
+            "isInternal": true
+          },
+          {
+            "href": "https://portfolio-sakthivelt.web.app/projects",
+            "text": "Projects",
+            "isInternal": true
+          },
+          {
+            "href": "https://portfolio-sakthivelt.web.app/about",
+            "text": "About",
+            "isInternal": true
+          },
+          {
+            "href": "https://portfolio-sakthivelt.web.app/projectrequest",
+            "text": "Project Request",
+            "isInternal": true
+          },
+          {
+            "href": "https://portfolio-sakthivelt.web.app/contact",
+            "text": "Contact",
+            "isInternal": true
+          },
+          {
+            "href": "https://github.com/sakthivelt",
+            "text": "Go to Profile",
+            "isInternal": false
+          },
+          {
+            "href": "https://www.linkedin.com/in/sakthivel-thangaraj",
+            "text": "LinkedIn",
+            "isInternal": false
+          },
+          {
+            "href": "https://www.instagram.com/_itz_s_a_k_t_h_i_/",
+            "text": "Instagram",
+            "isInternal": false
+          },
+          {
+            "href": "mailto:sakthiveltofficial@gmail.com",
+            "text": "Gmail",
+            "isInternal": false
+          },
+          {
+            "href": "https://github.com/sakthivelt",
+            "text": "GitHub",
+            "isInternal": false
+          }
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app",
+        "issueType": "structural",
+        "description": "Title too short",
+        "severity": "Medium",
+        "suggestion": "Extend title to 30-60 characters for better SEO impact"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app",
+        "issueType": "structural",
+        "description": "Missing meta description",
+        "severity": "High",
+        "suggestion": "Add a compelling meta description (150-160 characters recommended)"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app",
+        "issueType": "structural",
+        "description": "Multiple \u003Ch1\u003E tags found",
+        "severity": "Medium",
+        "suggestion": "Use only one H1 tag per page. Convert additional H1s to H2 or H3 tags"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app",
+        "issueType": "structural",
+        "description": "17 images without alt text",
+        "severity": "High",
+        "suggestion": "Add descriptive alt text to all images for accessibility and SEO"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app",
+        "issueType": "structural",
+        "description": "Low text-to-HTML ratio (1.1%)",
+        "severity": "Medium",
+        "suggestion": "Increase text content or reduce HTML markup. Aim for 15-25% text-to-HTML ratio"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app",
+        "issueType": "content",
+        "description": "Thin content (71 words)",
+        "severity": "High",
+        "suggestion": "Expand content to at least 300 words. Add valuable information that addresses user intent"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app",
+        "issueType": "hybrid",
+        "description": "Missing meta description",
+        "severity": "High",
+        "suggestion": "Optimize meta description for better SERP performance",
+        "aiSuggestion": "Suggested meta description: \"Experienced full stack & backend development freelancer specializing in MERN stack. Let's collaborate to create exceptional web experiences with innovation and excellence.\""
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app",
+        "issueType": "hybrid",
+        "description": "Title needs optimization",
+        "severity": "High",
+        "suggestion": "Optimize title for SEO and user engagement",
+        "aiSuggestion": "Suggested title: \"Freelancer Web Developer | Full Stack & Backend Projects\""
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/about",
+        "issueType": "content",
+        "description": "Thin content (245 words)",
+        "severity": "High",
+        "suggestion": "Expand content to at least 300 words. Add valuable information that addresses user intent"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/about",
+        "issueType": "hybrid",
+        "description": "Title needs optimization",
+        "severity": "High",
+        "suggestion": "Optimize title for SEO and user engagement",
+        "aiSuggestion": "Suggested title: \"Freelancer Web Developer | Full Stack & Backend Projects\""
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/contact",
+        "issueType": "hybrid",
+        "description": "Title needs optimization",
+        "severity": "High",
+        "suggestion": "Optimize title for SEO and user engagement",
+        "aiSuggestion": "Suggested title: \"Freelance Web Developer | Full Stack & Backend Projects Portfolio\""
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app",
+        "issueType": "hybrid",
+        "description": "Low readability score (4/10)",
+        "severity": "Medium",
+        "suggestion": "Improve content readability for better user experience",
+        "aiSuggestion": "Readability improvements: Improve readability by breaking content into clear sections with headings, such as 'About Me', 'Services', 'Experience', and 'Contact', to guide the user through the information.; Incorporate target keywords naturally into sentences rather than listing them; for example, use 'Full Stack Web Developer (MERN Stack)' in a descriptive paragraph about your skills and experience.; Enhance user value by providing more detailed information about projects, skills, and experience, such as specific technologies used, project outcomes, or client testimonials, to better match user intent and build credibility. | Sample improved content: \"SAKTHIVEL\nsaktiveltofficial@gmail.com\nHome\nProjects\nAbout\nProject Request\nContact\n\nFull Stack Web Developer (MERN Stack)\nLet's Work Together\n\n0+ Completed Projects\nUI & UX Developer\n0+ Satisfied Clients\n0 years Design Experience\n\nDeveloper partner\nDriving innovation and excellence as a versatile Ful...\""
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app",
+        "issueType": "hybrid",
+        "description": "Thin content (71 words)",
+        "severity": "High",
+        "suggestion": "Expand content to provide more value to users",
+        "aiSuggestion": "Expanded content: \"As a dedicated freelancer specializing in web development, I offer comprehensive services that cover both front-end and back-end development, making me a versatile full stack developer. My expertise lies in the MERN stack, which includes MongoDB, Express.js, React, and Node.js, allowing me to build dynamic, responsive, and scalable web applications from the ground up. Whether you need a sleek user interface, robust backend development, or an end-to-end solution, I am here to turn your ideas into...\" | Related topics to cover: freelancer web development, backend development services, full stack developer, freelance web developer, backend programming"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/projects",
+        "issueType": "structural",
+        "description": "Title too short",
+        "severity": "Medium",
+        "suggestion": "Extend title to 30-60 characters for better SEO impact"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/projects",
+        "issueType": "structural",
+        "description": "Missing meta description",
+        "severity": "High",
+        "suggestion": "Add a compelling meta description (150-160 characters recommended)"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/projects",
+        "issueType": "structural",
+        "description": "Multiple \u003Ch1\u003E tags found",
+        "severity": "Medium",
+        "suggestion": "Use only one H1 tag per page. Convert additional H1s to H2 or H3 tags"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/projects",
+        "issueType": "structural",
+        "description": "14 images without alt text",
+        "severity": "High",
+        "suggestion": "Add descriptive alt text to all images for accessibility and SEO"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/projects",
+        "issueType": "structural",
+        "description": "Low text-to-HTML ratio (0.5%)",
+        "severity": "Medium",
+        "suggestion": "Increase text content or reduce HTML markup. Aim for 15-25% text-to-HTML ratio"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/projects",
+        "issueType": "content",
+        "description": "Thin content (32 words)",
+        "severity": "High",
+        "suggestion": "Expand content to at least 300 words. Add valuable information that addresses user intent"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/projects",
+        "issueType": "content",
+        "description": "5 non-descriptive anchor texts found",
+        "severity": "Medium",
+        "suggestion": "Use descriptive anchor text that clearly indicates the link destination"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/projects",
+        "issueType": "hybrid",
+        "description": "Title needs optimization",
+        "severity": "High",
+        "suggestion": "Optimize title for SEO and user engagement",
+        "aiSuggestion": "Suggested title: \"Freelance Web Developer | Full Stack & Backend Projects\""
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/projects",
+        "issueType": "hybrid",
+        "description": "5 non-descriptive anchor texts found",
+        "severity": "Medium",
+        "suggestion": "Use descriptive anchor text that clearly indicates link destination",
+        "aiSuggestion": "Suggested improvements: \"\" → \"SWAP 2K23 Symposium Registration\", \"\" → \"ShopX GitHub Repository\", \"\" → \"E-Library GitHub Repository\""
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/projects",
+        "issueType": "hybrid",
+        "description": "Missing meta description",
+        "severity": "High",
+        "suggestion": "Optimize meta description for better SERP performance",
+        "aiSuggestion": "Suggested meta description: \"Explore the portfolio of Sakthivel, a skilled freelancer specializing in full stack and backend web development with expertise in React, Node.js, and MongoDB.\""
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/projects",
+        "issueType": "hybrid",
+        "description": "Low readability score (2/10)",
+        "severity": "Medium",
+        "suggestion": "Improve content readability for better user experience",
+        "aiSuggestion": "Readability improvements: Organize content into clear sections with headings (e.g., 'Projects', 'Skills', 'Contact') to improve structure and readability.; Incorporate target keywords naturally into sentences and descriptions rather than listing them without context, to improve keyword density and relevance.; Add descriptive text for each project, explaining the purpose, technologies used, and outcomes to provide user value and better match intent. | Sample improved content: \"SAKTHIVEL\nsaktiveltofficial@gmail.com\n\nHome\nProjects\nAbout\nProject Request\nContact\n\nAll Projects\n\nNext.js\nNode.js\nMongoDB\nTailwind CSS\n\nNational Level Tech Symposium (Registration Website)\nReact.js\nRedux\nTailwind CSS\n\nShopX (Billing System)\nReact.js\nNode.js\nTailwind CSS\nExpress\n\nE-Library\nReact.js\nN...\""
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/projects",
+        "issueType": "hybrid",
+        "description": "Thin content (32 words)",
+        "severity": "High",
+        "suggestion": "Expand content to provide more value to users",
+        "aiSuggestion": "Expanded content: \"I am SAKTHIVEL, a dedicated and skilled freelancer specializing in comprehensive web development services. With expertise spanning both frontend and backend development, I offer full stack solutions tailored to meet diverse client needs. My portfolio showcases a range of projects that highlight my proficiency in modern technologies and my commitment to delivering high-quality, functional applications.\n\nOne of my notable projects is the National Level Tech Symposium Registration Website, built us...\" | Related topics to cover: freelancer, web development, backend development, full stack, frontend development"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/about",
+        "issueType": "structural",
+        "description": "Title too short",
+        "severity": "Medium",
+        "suggestion": "Extend title to 30-60 characters for better SEO impact"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/about",
+        "issueType": "structural",
+        "description": "Missing meta description",
+        "severity": "High",
+        "suggestion": "Add a compelling meta description (150-160 characters recommended)"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/about",
+        "issueType": "structural",
+        "description": "Multiple \u003Ch1\u003E tags found",
+        "severity": "Medium",
+        "suggestion": "Use only one H1 tag per page. Convert additional H1s to H2 or H3 tags"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/about",
+        "issueType": "structural",
+        "description": "11 images without alt text",
+        "severity": "High",
+        "suggestion": "Add descriptive alt text to all images for accessibility and SEO"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/about",
+        "issueType": "structural",
+        "description": "Low text-to-HTML ratio (4.3%)",
+        "severity": "Medium",
+        "suggestion": "Increase text content or reduce HTML markup. Aim for 15-25% text-to-HTML ratio"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/about",
+        "issueType": "hybrid",
+        "description": "Missing meta description",
+        "severity": "High",
+        "suggestion": "Optimize meta description for better SERP performance",
+        "aiSuggestion": "Suggested meta description: \"Experienced full stack web developer & freelancer specializing in backend development. Explore my diverse portfolio of client projects and request yours today.\""
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/about",
+        "issueType": "hybrid",
+        "description": "Low readability score (5/10)",
+        "severity": "Medium",
+        "suggestion": "Improve content readability for better user experience",
+        "aiSuggestion": "Readability improvements: Improve readability by breaking long sentences into shorter ones and correcting grammatical errors (e.g., 'I have developed a diverse mindset' is vague; rephrase for clarity).; Incorporate target keywords more naturally and strategically, especially 'Full Stack Developer' and 'MERN', to improve SEO relevance without overstuffing.; Restructure content with clear headings (e.g., separate sections for Education, Experience, Skills) to enhance scannability and user engagement. | Sample improved content: \"SAKTHIVEL\nSAKTHIVEL\nsaktiveltofficial@gmail.com\nHome\nProjects\nAbout\nProject Request\nContact\n\nFullStack Web Developer & Designer\nBased in India.\n\nI create web projects for many clients. This has taught me to understand different customer needs. I know how to communicate well with them.\n\nMy web design...\""
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/about",
+        "issueType": "hybrid",
+        "description": "Thin content (245 words)",
+        "severity": "High",
+        "suggestion": "Expand content to provide more value to users",
+        "aiSuggestion": "Expanded content: \"As a dedicated freelancer specializing in web development, I bring a comprehensive skill set to every project, with a strong focus on both front-end and backend development. My journey into the world of full stack development began as a personal hobby, which quickly evolved into a professional passion. Over the years, I have honed my abilities to deliver robust, user-friendly websites that meet the diverse needs of clients across various industries. Based in India, I take pride in offering high-...\" | Related topics to cover: Freelancer web development services, backend development for hire, full stack developer freelance, freelance web developer portfolio, hiring freelance backend developers"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/projectrequest",
+        "issueType": "structural",
+        "description": "Title too short",
+        "severity": "Medium",
+        "suggestion": "Extend title to 30-60 characters for better SEO impact"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/projectrequest",
+        "issueType": "structural",
+        "description": "Missing meta description",
+        "severity": "High",
+        "suggestion": "Add a compelling meta description (150-160 characters recommended)"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/projectrequest",
+        "issueType": "structural",
+        "description": "Multiple \u003Ch1\u003E tags found",
+        "severity": "Medium",
+        "suggestion": "Use only one H1 tag per page. Convert additional H1s to H2 or H3 tags"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/projectrequest",
+        "issueType": "structural",
+        "description": "12 images without alt text",
+        "severity": "High",
+        "suggestion": "Add descriptive alt text to all images for accessibility and SEO"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/projectrequest",
+        "issueType": "structural",
+        "description": "Low text-to-HTML ratio (0.5%)",
+        "severity": "Medium",
+        "suggestion": "Increase text content or reduce HTML markup. Aim for 15-25% text-to-HTML ratio"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/projectrequest",
+        "issueType": "content",
+        "description": "Thin content (15 words)",
+        "severity": "High",
+        "suggestion": "Expand content to at least 300 words. Add valuable information that addresses user intent"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/projectrequest",
+        "issueType": "hybrid",
+        "description": "Title needs optimization",
+        "severity": "High",
+        "suggestion": "Optimize title for SEO and user engagement",
+        "aiSuggestion": "Suggested title: \"Freelance Web Developer | Full Stack & Backend Projects\""
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/projectrequest",
+        "issueType": "hybrid",
+        "description": "Missing meta description",
+        "severity": "High",
+        "suggestion": "Optimize meta description for better SERP performance",
+        "aiSuggestion": "Suggested meta description: \"Hire a skilled freelancer for web development, backend, and full stack projects. Explore my portfolio and let's collaborate on your next big idea.\""
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/projectrequest",
+        "issueType": "hybrid",
+        "description": "Low readability score (2/10)",
+        "severity": "Medium",
+        "suggestion": "Improve content readability for better user experience",
+        "aiSuggestion": "Readability improvements: Restructure content into clear sections with headings (e.g., Home, About, Services) to improve organization and readability.; Incorporate target keywords naturally into sentences and headings rather than listing them without context to enhance SEO and user understanding.; Expand content with descriptive paragraphs explaining services, expertise, and value proposition to better match user intent and provide meaningful information. | Sample improved content: \"Let's work together.  \nShare your details below.  \nName  \nYour Email  \nMobile Number  \nAddress  \nService Request  \nDesign & Develop  \nDevelop Only  \nSEO, Design & Develop  \nContact me on LinkedIn, Instagram, Gmail, or GitHub....\""
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/projectrequest",
+        "issueType": "hybrid",
+        "description": "Thin content (15 words)",
+        "severity": "High",
+        "suggestion": "Expand content to provide more value to users",
+        "aiSuggestion": "Expanded content: \"Welcome to my freelance web development services! I am a dedicated and experienced freelancer specializing in web development, backend development, and full stack solutions. Whether you're a startup, small business, or an individual looking to establish a strong online presence, I offer tailored services to meet your unique needs and help bring your vision to life.\n\nMy expertise covers a wide range of areas, including custom website design and development, robust backend systems, and comprehensi...\" | Related topics to cover: freelancer web development, backend development services, full stack developer freelance, hiring freelance web developers, web development project management"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/contact",
+        "issueType": "structural",
+        "description": "Title too short",
+        "severity": "Medium",
+        "suggestion": "Extend title to 30-60 characters for better SEO impact"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/contact",
+        "issueType": "structural",
+        "description": "Missing meta description",
+        "severity": "High",
+        "suggestion": "Add a compelling meta description (150-160 characters recommended)"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/contact",
+        "issueType": "structural",
+        "description": "Multiple \u003Ch1\u003E tags found",
+        "severity": "Medium",
+        "suggestion": "Use only one H1 tag per page. Convert additional H1s to H2 or H3 tags"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/contact",
+        "issueType": "structural",
+        "description": "9 images without alt text",
+        "severity": "High",
+        "suggestion": "Add descriptive alt text to all images for accessibility and SEO"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/contact",
+        "issueType": "structural",
+        "description": "Low text-to-HTML ratio (0.4%)",
+        "severity": "Medium",
+        "suggestion": "Increase text content or reduce HTML markup. Aim for 15-25% text-to-HTML ratio"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/contact",
+        "issueType": "content",
+        "description": "Thin content (10 words)",
+        "severity": "High",
+        "suggestion": "Expand content to at least 300 words. Add valuable information that addresses user intent"
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/contact",
+        "issueType": "hybrid",
+        "description": "Missing meta description",
+        "severity": "High",
+        "suggestion": "Optimize meta description for better SERP performance",
+        "aiSuggestion": "Suggested meta description: \"Explore the portfolio of Sakthivel, a skilled freelancer specializing in backend and full stack web development. Connect for your next project.\""
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/contact",
+        "issueType": "hybrid",
+        "description": "Low readability score (2/10)",
+        "severity": "Medium",
+        "suggestion": "Improve content readability for better user experience",
+        "aiSuggestion": "Readability improvements: Add descriptive text and headings to improve clarity and structure, as the content is currently repetitive and lacks meaningful information.; Incorporate target keywords naturally into headings, body text, and metadata to improve SEO relevance and keyword density, which is currently non-existent.; Provide valuable content such as project descriptions, about section details, or contact information explanations to better match user intent and enhance user engagement. | Sample improved content: \"Find me on social media.\n\nLinkedIn: view profile.\nInstagram: view profile.\nGitHub: view profile.\nGmail: view profile.\n\nLinkedIn, Instagram, Gmail, GitHub....\""
+      },
+      {
+        "pageUrl": "https://portfolio-sakthivelt.web.app/contact",
+        "issueType": "hybrid",
+        "description": "Thin content (10 words)",
+        "severity": "High",
+        "suggestion": "Expand content to provide more value to users",
+        "aiSuggestion": "Expanded content: \"Welcome to my professional portfolio. I am Sakthivel, a dedicated and experienced freelancer specializing in web development, backend development, and full stack solutions. With a passion for creating efficient, scalable, and user-friendly digital experiences, I offer comprehensive services tailored to meet your unique project needs. Whether you're a startup looking to build a robust online presence or an established business seeking to enhance your backend infrastructure, I am here to help brin...\" | Related topics to cover: freelancer web development, backend development services, full stack developer freelance, hiring freelance web developers, freelance backend programming"
+      }
+    ],
+    "summary": {
+      "totalPages": 5,
+      "totalIssues": 57,
+      "highSeverityIssues": 35,
+      "mediumSeverityIssues": 22,
+      "lowSeverityIssues": 0,
+      "structuralIssuesPercentage": 43.859649122807,
+      "contentIssuesPercentage": 10.5263157894737
+    },
+    "recommendations": [
+      "Priority: Address 35 high-severity issues first",
+      "Implement meta descriptions for better SERP performance",
+      "Enhance content quality and depth for better user engagement",
+      "Add alt text to images for accessibility and SEO"
+    ],
+    "generatedAt": "2025-09-15T07:07:32.909Z"
+  }
+}
